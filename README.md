@@ -1,0 +1,2 @@
+# ANATOMICA — Human Atlas
+Run npm install and npm run dev. Both GLB models are bundled locally. Meshopt decoding is enabled. Models and catalog are unchanged from open-anatomy-3d; display materials are customized. See public/ATTRIBUTION.md and public/LICENSE-MODELS.md. Educational only. Joint catalog entries without meshes are not displayed. This replaces the procedural atlas; heartbeat and breathing animations are not carried over because the static anatomical meshes have no physiological rig.
